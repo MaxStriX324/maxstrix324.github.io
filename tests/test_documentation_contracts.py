@@ -147,7 +147,7 @@ class DocumentationContractsTests(unittest.TestCase):
         self.assertIn("не релиз", road)
         self.assertIn("кандидатные ветки", road)
         self.assertIn("не принята", road)
-        self.assertIn("AUTF v1.0.0", road)
+        self.assertIn("autf v1.0.0", road)
         self.assertIn("аппаратные испытания", home)
         self.assertIn("не содержит готовый испытанный ecu", ecu)
         self.assertIn("не проверены на электрическую безопасность", flyback)
