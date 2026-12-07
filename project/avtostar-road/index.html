@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg"><meta name="theme-color" content="#07111f">
+  <title>AVTOSTAR Road — мониторинг дорожного покрытия | MaxStriX324</title>
+  <meta name="description" content="AVTOSTAR Road — исследовательская платформа сбора дорожных измерений: ESP32, IMU, GPS, Android-шлюз и серверная аналитика. Прототип в разработке.">
+  <meta name="robots" content="index,follow"><link rel="canonical" href="https://maxstrix324.github.io/project/avtostar-road/">
+  <meta property="og:type" content="article"><meta property="og:title" content="AVTOSTAR Road — дорожная телеметрия">
+  <meta property="og:description" content="От автономного регистратора ESP32 до Android-шлюза и серверной аналитики. Исследовательский проект на стадии интеграции.">
+  <meta property="og:url" content="https://maxstrix324.github.io/project/avtostar-road/">
+  <meta property="og:image" content="https://maxstrix324.github.io/assets/social/projects.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Инженерные проекты MaxStriX324"><meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <nav class="nav"><div class="container nav-inner"><a class="brand" href="/">MaxStriX324</a><div class="nav-links"><a href="/">Главная</a><a href="/about/">Обо мне</a><a href="/project/">Проекты</a><a href="https://github.com/MaxStriX324">GitHub</a></div></div></nav>
+  <header class="subhero case-hero"><div class="container narrow">
+    <p class="eyebrow">AVTOSTAR · ROAD TELEMETRY · R&D</p><h1>AVTOSTAR Road</h1>
+    <p class="lead">Исследовательская платформа для сбора и синхронизации дорожных измерений — от автономного регистратора до Android-шлюза и серверной аналитики.</p>
+    <div class="case-summary-tags"><span>Физический прототип</span><span>Активная интеграция</span><span>Не релиз</span></div>
+    <div class="actions"><a class="button primary" href="#stage">Стадия разработки</a><a class="button" href="/project/">Все проекты</a></div>
+  </div></header>
+  <main>
+    <section class="section case-intro"><div class="container article-layout">
+      <aside class="article-aside"><p class="section-label">ПРОЕКТ / КРАТКО</p><div class="fact-list"><p><span>Регистратор</span><strong>ESP32 · MPU6500 · GPS · microSD</strong></p>
+        <p><span>Мобильный узел</span><strong>Android-шлюз и синхронизация</strong></p>
+        <p><span>Сервер</span><strong>Приём и анализ поездок</strong></p>
+        <p><span>Стадия</span><strong>Прототип · интеграция продолжается</strong></p>
+        <p><span>Исходный код</span><strong>Пока не опубликован</strong></p></div></aside>
+      <article class="article prose-long"><h2>Задача</h2>
+        <p>AVTOSTAR Road собирает данные о движении автомобиля и состоянии дорожного покрытия, связывая показания датчиков с координатами и временем. Цель — получить достоверный набор исходных измерений для последующей обработки, сравнения поездок и исследования качества дорог.</p>
+        <h2 id="architecture">Архитектура</h2>
+        <p>Автономный регистратор на ESP32 записывает инерциальные измерения и GPS на карту памяти. Android-приложение используется как мобильный участник системы: для связи с устройством, работы с поездкой и синхронизации данных. Серверная часть принимает исходные материалы, хранит их и предоставляет инструменты просмотра и анализа.</p>
+        <p>Ключевой принцип — не терять исходные данные и не смешивать результаты разных устройств, поездок и временных шкал. Универсальный формат данных и правила синхронизации развиваются вместе с интеграцией платформы.</p></article>
+    </div></section>
+    <section class="section alt" id="stage"><div class="container narrow"><p class="section-label">СТАДИЯ РАЗРАБОТКИ</p><h2 class="section-title">Прототип и интеграция</h2><div class="prose">
+        <p>Базовый регистратор собран; отдельные узлы проходили стендовые проверки, а сбор данных проводился в полевых поездках. Параллельно развиваются Android-приложение, серверный приём данных и общий контракт обмена.</p>
+        <p>Система пока не является релизом и не прошла полную интеграционную приёмку. Реализации в отдельных ветках и кандидатных изменениях не следует считать готовой версией продукта до их объединения и проверки.</p>
+      </div></div></section>
+      <section class="section"><div class="container narrow"><p class="section-label">ГРАНИЦЫ ПОДТВЕРЖДЕНИЯ</p><h2 class="section-title">Что пока нельзя считать готовым</h2><div class="prose">
+        <p>Платформа пока не заявляет точность автоматического определения дефектов дороги и не является готовой системой мониторинга автопарка. Для этого нужны согласованные полевые наборы данных, оценка качества измерений и отдельная проверка алгоритмов анализа.</p>
+        <p>Интеграция дополнительных источников, включая сотовые данные, OBD и отдельные датчики, проводится по мере готовности драйверов и протоколов. Их наличие в планах не означает, что эти каналы уже входят в подтверждённую запись.</p>
+      </div></div></section>
+  </main>
+  <footer><div class="container footer-inner"><div><strong>Максим Стародуб · MaxStriX324</strong><p>AVTOSTAR · инженерные проекты и исследования.</p></div><div class="footer-links"><a href="/privacy/">Конфиденциальность</a><a href="/">Главная</a><a href="/project/">Проекты</a><a href="https://github.com/MaxStriX324">GitHub</a></div></div></footer>
+  <script defer src="/assets/analytics.js"></script>
+</body>
+</html>

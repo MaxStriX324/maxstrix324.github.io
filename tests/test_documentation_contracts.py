@@ -19,6 +19,7 @@ class DocumentationContractsTests(unittest.TestCase):
         catalog = json.loads((ROOT / "data/lab-tools.json").read_text(encoding="utf-8"))
         rigol = next(tool for tool in catalog["tools"] if tool["slug"] == "rigol-oscilloscope-sorter")
         self.assertIn("20 каналов", rigol["description"])
+        self.assertIn("D0–D15", rigol["description"])
         self.assertIn("20 каналов", page)
         self.assertIn("D0–D15", page)
         self.assertNotIn("не обещает выгрузку всех цифровых каналов", page)
@@ -128,6 +129,25 @@ class DocumentationContractsTests(unittest.TestCase):
         self.assertIn("<loc>" + new_url + "</loc>", sitemap)
         self.assertNotIn("/project/900-ruk/", sitemap)
 
+
+
+    def test_avtostar_project_pages_are_in_sitemap_and_statused_carefully(self):
+        sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
+        routes = ("avtostar-road", "avtostar-home", "avtostar-ecu",
+                  "flyback-transformer-designer", "kicad-component-library")
+        for slug in routes:
+            with self.subTest(slug=slug):
+                self.assertTrue((ROOT / "project" / slug / "index.html").is_file())
+                self.assertIn(f"https://maxstrix324.github.io/project/{slug}/", sitemap)
+
+        road = self.read_page("project/avtostar-road").lower()
+        home = self.read_page("project/avtostar-home").lower()
+        ecu = self.read_page("project/avtostar-ecu").lower()
+        flyback = self.read_page("project/flyback-transformer-designer").lower()
+        self.assertIn("не является релизом", road)
+        self.assertIn("аппаратные испытания", home)
+        self.assertIn("не содержит готовый испытанный ecu", ecu)
+        self.assertIn("не проверены на электрическую безопасность", flyback)
 
 
 if __name__ == "__main__":

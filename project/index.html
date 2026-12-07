@@ -6,7 +6,7 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <meta name="theme-color" content="#07111f">
   <title>Проекты — Максим Стародуб / MaxStriX324</title>
-  <meta name="description" content="Проекты Максима Стародуба: ПАЗ-3206, Nissan Leaf, библиотека KiCad, инструменты для STM32 и лаборатории, WorkBalance и 900 рук.">
+  <meta name="description" content="Инженерные проекты MaxStriX324: AVTOSTAR Road, Home и ECU, flyback-трансформаторы, KiCad, силовая электроника, автомобили и программные сервисы.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://maxstrix324.github.io/project/">
 <meta property="og:type" content="article">
@@ -43,9 +43,19 @@
             <div class="detail-note">Исследование · опубликована статья</div>
           </a>
 
-          <a class="detail-card" href="https://github.com/MaxStriX324/kicad-component-library">
-            <div><p class="project-meta">KICAD · HARDWARE · OPEN SOURCE</p><h3>Библиотека компонентов KiCad</h3><p>Собственная библиотека символов, посадочных мест и 3D-моделей. Опубликованы элементы для UCC21750 и каркаса EC3503, есть установщик и обновление для Windows. Распиновка и часть моделей предварительные и требуют проверки.</p><div class="tags"><span>Symbols</span><span>Footprints</span><span>3D</span></div><span class="text-link">Исходники и установка ↗</span></div>
+          <a class="detail-card" href="/project/kicad-component-library/">
+            <div><p class="project-meta">KICAD · HARDWARE · OPEN SOURCE</p><h3>Библиотека компонентов KiCad</h3><p>Собственная библиотека символов, посадочных мест и 3D-моделей. Опубликованы элементы для UCC21750 и каркаса EC3503, есть установщик и обновление для Windows. Распиновка и часть моделей предварительные и требуют проверки.</p><div class="tags"><span>Symbols</span><span>Footprints</span><span>3D</span></div><span class="text-link">Описание, исходники и установка →</span></div>
             <div class="detail-note">Открытая библиотека · развивается</div>
+          </a>
+
+          <a class="detail-card" href="/project/avtostar-home/">
+            <div><p class="project-meta">AVTOSTAR · ESP8266 · ESP-NOW · RS-485</p><h3>AVTOSTAR Home</h3><p>Модульная локальная автоматизация дома и автодома: сенсорный выключатель, релейный модуль и центральный контроллер. Аппаратная и программная разработка продолжается.</p><div class="tags"><span>ESP8266</span><span>ESP-NOW</span><span>RS-485</span></div><span class="text-link">Архитектура и состояние →</span></div><div class="detail-note">Разработка · аппаратные испытания впереди</div>
+          </a>
+          <a class="detail-card" href="/project/avtostar-ecu/">
+            <div><p class="project-meta">AVTOSTAR · STM32 · ENGINE MANAGEMENT</p><h3>AVTOSTAR ECU</h3><p>Концепция модульного семейства ECU-4/6/8 на общей архитектуре STM32 с планируемой интеграцией rusEFI. Готового испытанного контроллера пока нет.</p><div class="tags"><span>STM32F407</span><span>rusEFI</span><span>Automotive</span></div><span class="text-link">Концепция и ограничения →</span></div><div class="detail-note">Концепция · проектирование</div>
+          </a>
+          <a class="detail-card" href="/project/flyback-transformer-designer/">
+            <div><p class="project-meta">POWER ELECTRONICS · MAGNETICS · PYTHON</p><h3>Flyback Transformer Designer</h3><p>Ранний прототип инструмента для предварительного расчёта многобмоточных flyback-трансформаторов в режиме DCM. Расчёты ещё не подтверждены безопасными аппаратными испытаниями.</p><div class="tags"><span>Flyback</span><span>DCM</span><span>Transformer</span></div><span class="text-link">Описание прототипа →</span></div><div class="detail-note">Ранний прототип · расчёты предварительные</div>
           </a>
 
           <a class="detail-card" href="https://www.drive2.ru/b/741253357124994109/"><div><p class="project-meta">REVERSE ENGINEERING · ELECTRIC DRIVE</p><h3>Исследование инвертора DMOC-645</h3><p>Техническая публикация о конструкции Azure Dynamics DMOC-645 и плате измерения тока. Материал об изучении устройства, а не о завершённой собственной разработке инвертора.</p><span class="text-link">Статья на DRIVE2 ↗</span></div><div class="detail-note">Исследование · публикация</div></a>
@@ -55,10 +65,9 @@
             <div class="detail-note">Концепция · в проработке</div>
           </article>
 
-          <article class="detail-card">
-            <div><p class="project-meta">GPS · SENSORS · DATA</p><h3>Мониторинг качества дорог</h3><p>Опытный образец устройства с GPS, акселерометром и датчиком вибрации для автоматического сбора информации о неровностях дорожного покрытия. Идея — накопление общей базы по маршрутам коммерческого транспорта, условный «Яндекс.Кочки».</p><div class="tags"><span>GPS</span><span>Accelerometer</span><span>Data</span></div></div>
-            <div class="detail-note">Опытный образец</div>
-          </article>
+          <a class="detail-card" href="/project/avtostar-road/">
+            <div><p class="project-meta">AVTOSTAR · GPS · IMU · DATA</p><h3>AVTOSTAR Road</h3><p>Исследовательская платформа дорожных измерений: регистратор ESP32, GPS/IMU, Android-шлюз и серверная аналитика. Базовые узлы проверялись отдельно; интеграция продукта продолжается.</p><div class="tags"><span>ESP32</span><span>GPS</span><span>IMU</span><span>Android</span></div><span class="text-link">Архитектура и текущая стадия →</span></div><div class="detail-note">Прототип · интеграция продолжается</div>
+          </a>
         </div>
       </div>
     </section>
@@ -125,7 +134,7 @@
 <a class="detail-card" href="https://github.com/MaxStriX324/kicad-svg-lasergrbl"><div><p class="project-meta">KICAD · SVG · LASERGRBL</p><h3>KiCad SVG → LaserGRBL</h3><p>Конвертер слоёв KiCad SVG в PNG и готовые растровые G-code .nc (binary/grayscale), с группировкой файлов по папкам плат и проверкой размеров.</p><div class="tags"><span>KiCad 10</span><span>SVG</span><span>PNG</span></div><span class="text-link">GitHub ↗</span></div></a>
 <a class="detail-card" href="https://github.com/MaxStriX324/kicad-drl-cnc3018"><div><p class="project-meta">KICAD · DRL · GRBL</p><h3>KiCad DRL → CNC3018</h3><p>Конвертер Excellon DRL в GRBL TAP с графическим интерфейсом Tkinter, сортировкой сверловки и перфорацией контура. Обновлённая версия проверена программно, но не на станке.</p><div class="tags"><span>Excellon</span><span>CNC3018</span><span>G-code</span></div><span class="text-link">GitHub ↗</span></div></a>
 <a class="detail-card" href="/project/stm32-stlink-flasher/"><div><p class="project-meta">STM32 · ST-LINK · WINDOWS</p><h3>STM32 ST-Link Flasher</h3><p>GUI для прошивки STM32F103/F405 через ST-Link: определение семейства MCU, запись BIN, verify и журнал. Аппаратные испытания ещё не проведены.</p><div class="tags"><span>STM32</span><span>ST-Link</span><span>GUI</span></div><span class="text-link">Описание проекта →</span></div></a>
-<a class="detail-card" href="https://github.com/MaxStriX324/rigol-oscilloscope-sorter"><div><p class="project-meta">RIGOL · SMB · AUTOMATION</p><h3>Rigol Oscilloscope Sorter</h3><p>Сортировка файлов Rigol DHO814/DHO924S после 60 секунд без изменений; экспорт поддерживаемых измерений в Excel. Подтверждены 4 аналоговых и 16 цифровых каналов DHO924S + PLA2216.</p><div class="tags"><span>DHO814</span><span>DHO924S</span><span>XLSX</span></div><span class="text-link">GitHub ↗</span></div></a>
+<a class="detail-card" href="https://github.com/MaxStriX324/rigol-oscilloscope-sorter"><div><p class="project-meta">RIGOL · SMB · AUTOMATION</p><h3>Rigol Oscilloscope Sorter</h3><p>Сортировка файлов Rigol DHO814/DHO924S после 60 секунд без изменений; подтверждён Excel-экспорт 20 каналов (CH1–CH4 и D0–D15) на DHO924S + PLA2216.</p><div class="tags"><span>DHO814</span><span>DHO924S</span><span>XLSX</span></div><span class="text-link">GitHub ↗</span></div></a>
 <!-- LAB_TOOLS_GENERATED_END -->
         </div>
       </div>
