@@ -79,3 +79,52 @@
 
 /* Project readiness is expressed in plain descriptive text, not inflated badges. */
 .project-status-note{font-size:.95rem;line-height:1.5;color:#9aaab8;max-width:760px;margin:14px 0 0}
+
+
+/* AVTOSTAR identity: graphite base with restrained orange accents. */
+.avtostar-page .nav{border-bottom-color:#3b2b20}
+.avtostar-page .brand{color:#f3a06a}
+.avtostar-page .eyebrow,.avtostar-page .section-label{color:#f29a58}
+.avtostar-page .subhero{background:radial-gradient(circle at 78% 24%,#3a2417 0,transparent 30%),linear-gradient(145deg,#111419,#0a0c0f)}
+.avtostar-page .button.primary{background:#f47a24;border-color:#f47a24;color:#17100b}
+.avtostar-page .button.primary:hover{background:#ff984b;border-color:#ff984b}
+.avtostar-page .case-summary-tags span{border-color:#674126;background:#1d1712;color:#ffd0ad}
+.avtostar-page .text-link:hover{color:#ffad75;border-color:#f47a24}
+.avtostar-page .detail-note{border-color:#624126;color:#f2b080}
+.avtostar-wordmark{display:inline-block;letter-spacing:-.065em}
+.avtostar-wordmark span{color:#f47a24}
+.avtostar-page .case-hero h1{font-size:clamp(3.2rem,10vw,7.2rem)}
+.avtostar-intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}
+.avtostar-info-card{padding:24px;border:1px solid #30343a;border-radius:14px;background:#11151a}
+.avtostar-info-card strong{display:block;color:#f0a06a;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase}
+.avtostar-info-card p{margin:10px 0 0;color:#aeb8c2}
+.avtostar-principles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.avtostar-principle{padding:22px;border:1px solid #2e343b;border-radius:13px;background:#0d1115}
+.avtostar-principle span{display:block;color:#f47a24;font:700 .8rem ui-monospace,monospace}
+.avtostar-principle h3{margin:16px 0 7px;font-size:1.15rem}
+.avtostar-principle p{margin:0;color:#9daab6;font-size:.94rem}
+.avtostar-foundation-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:28px}
+.avtostar-foundation-card{padding:24px;border:1px solid #30343a;border-radius:14px;background:#11151a;text-decoration:none}
+.avtostar-foundation-card h3{margin:0 0 9px;font-size:1.2rem}
+.avtostar-foundation-card p{margin:0 0 16px;color:#aab5bf}
+.avtostar-foundation-card:hover{border-color:#a85c2c}
+.avtostar-section{background:linear-gradient(180deg,#101317,#0a0c0f);border-top:1px solid #35271f;border-bottom:1px solid #35271f}
+.avtostar-section .section-label{color:#f29a58}
+.avtostar-section-lead{max-width:900px;font-size:1.12rem}
+.avtostar-overview-card{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin-top:30px;padding:30px 34px;border:1px solid #704323;border-radius:17px;background:radial-gradient(circle at 90% 15%,rgba(244,122,36,.15),transparent 34%),linear-gradient(115deg,#17191c,#101317);text-decoration:none;overflow:hidden}
+.avtostar-overview-card:before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:#f47a24}
+.avtostar-overview-card strong{font-size:clamp(2.2rem,5vw,3.8rem);line-height:1;letter-spacing:-.06em}
+.avtostar-overview-card strong span{color:#f47a24}
+.avtostar-overview-kicker{font-size:.72rem;letter-spacing:.16em;color:#e8a06e;font-weight:700}
+.avtostar-overview-card>span:nth-of-type(2){color:#9eabb6}
+.avtostar-overview-card:hover{border-color:#f47a24}
+.avtostar-track-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.avtostar-track-card{min-height:320px;border-color:#33302c;background:#0d1115}
+.avtostar-track-card:hover{border-color:#a85c2c}
+.avtostar-home-card{border-color:#654126;background:linear-gradient(145deg,#1b1713,#0b0e12)}
+.avtostar-home-card:hover{border-color:#f47a24}
+@media(max-width:900px){.avtostar-track-grid{grid-template-columns:1fr}.avtostar-principles{grid-template-columns:1fr}.avtostar-intro-grid{grid-template-columns:1fr}}
+@media(max-width:650px){.avtostar-overview-card{padding:24px 22px}.avtostar-foundation-grid{grid-template-columns:1fr}.avtostar-track-card{min-height:auto}}
+
+.hero .actions .button[href="/project/avtostar/"]{border-color:#704323;color:#ffad75}
+.hero .actions .button[href="/project/avtostar/"]:hover{background:#21170f;border-color:#f47a24}

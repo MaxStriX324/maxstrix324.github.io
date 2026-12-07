@@ -21,7 +21,7 @@
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <nav class="nav"><div class="container nav-inner"><a class="brand" href="/">MaxStriX324</a><div class="nav-links"><a href="/">Главная</a><a href="/about/">Обо мне</a><a href="/project/">Проекты</a><a href="https://github.com/MaxStriX324">GitHub</a></div></div></nav>
+  <nav class="nav"><div class="container nav-inner"><a class="brand" href="/">MaxStriX324</a><div class="nav-links"><a href="/">Главная</a><a href="/about/">Обо мне</a><a href="/project/avtostar/">AVTOSTAR</a><a href="/project/">Проекты</a><a href="https://github.com/MaxStriX324">GitHub</a></div></div></nav>
 
   <header class="subhero">
     <div class="container narrow">
@@ -33,10 +33,38 @@
   </header>
 
   <main>
+    <section class="section avtostar-section">
+      <div class="container">
+        <p class="section-label">01 / AVTOSTAR · AUTOMOTIVE & AUTOMATION</p>
+        <h2 class="section-title">Инженерная экосистема AVTOSTAR</h2>
+        <p class="lead avtostar-section-lead">Семейство самостоятельных разработок на стыке автомобильной электроники, embedded-систем и локальной автоматизации. Не единый готовый продукт: у каждого направления своя архитектура и стадия зрелости.</p>
+        <a class="avtostar-overview-card" href="/project/avtostar/">
+          <span class="avtostar-overview-kicker">AUTOMOTIVE · AUTOMATION · EMBEDDED</span>
+          <strong>AVTO<span>STAR</span></strong>
+          <span>Road · Home · ECU</span>
+          <span class="text-link">Принципы, направления и общая инженерная база →</span>
+        </a>
+        <div class="project-cards avtostar-track-grid">
+          <a class="detail-card avtostar-track-card" href="/project/avtostar-road/">
+            <div><p class="project-meta">ROAD · TELEMETRY · ESP32</p><h3>AVTOSTAR Road</h3><p>Регистратор дорожных измерений, GPS/IMU, синхронизация с Android и серверная аналитика. Базовые узлы проверялись отдельно; интеграция платформы продолжается.</p><div class="tags"><span>ESP32</span><span>GPS</span><span>IMU</span><span>Android</span></div></div>
+            <div class="detail-note">Опытный образец · интеграция продолжается</div>
+          </a>
+          <a class="detail-card avtostar-track-card" href="/project/avtostar-home/">
+            <div><p class="project-meta">HOME · ESP8266 · ESP-NOW · RS-485</p><h3>AVTOSTAR Home</h3><p>Модульная локальная автоматизация дома и автодома: выключатель, релейный модуль и центральный контроллер. Аппаратная разработка продолжается.</p><div class="tags"><span>ESP8266</span><span>ESP-NOW</span><span>RS-485</span></div></div>
+            <div class="detail-note">Разработка · аппаратные испытания впереди</div>
+          </a>
+          <a class="detail-card avtostar-track-card" href="/project/avtostar-ecu/">
+            <div><p class="project-meta">ECU · STM32 · ENGINE MANAGEMENT</p><h3>AVTOSTAR ECU</h3><p>Планируемое семейство ECU-4/6/8 на общей архитектуре STM32 с отдельной интеграцией rusEFI. Готового испытанного контроллера пока нет.</p><div class="tags"><span>STM32F407</span><span>rusEFI</span><span>Automotive</span></div></div>
+            <div class="detail-note">Концепция · проектирование</div>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <section class="section">
       <div class="container">
-        <p class="section-label">01 / HARDWARE & EV</p>
-        <h2 class="section-title">Электроника и электропривод</h2>
+        <p class="section-label">02 / HARDWARE & POWER</p>
+        <h2 class="section-title">Электроника, силовые системы и исследования</h2>
         <div class="project-cards">
 <a class="detail-card" href="/project/nissan-leaf-hv/">
             <div><p class="project-meta">EV · CAN · HIGH VOLTAGE · BATTERY-EMULATOR</p><h3>Nissan Leaf HV Lab</h3><p>Лабораторная система на базе HV-батареи Nissan Leaf AZE0 и PDM: CAN, зарядка, управление высоковольтной частью, измерения и дальнейшая интеграция компонентов в гибридные и стационарные системы.</p><div class="tags"><span>Leaf</span><span>BMS</span><span>PDM</span><span>CAN</span></div><span class="text-link">Описание проекта →</span></div>
@@ -48,12 +76,6 @@
             <div class="detail-note">Открытая библиотека · развивается</div>
           </a>
 
-          <a class="detail-card" href="/project/avtostar-home/">
-            <div><p class="project-meta">AVTOSTAR · ESP8266 · ESP-NOW · RS-485</p><h3>AVTOSTAR Home</h3><p>Модульная локальная автоматизация дома и автодома: сенсорный выключатель, релейный модуль и центральный контроллер. Аппаратная и программная разработка продолжается.</p><div class="tags"><span>ESP8266</span><span>ESP-NOW</span><span>RS-485</span></div><span class="text-link">Архитектура и состояние →</span></div><div class="detail-note">Разработка · аппаратные испытания впереди</div>
-          </a>
-          <a class="detail-card" href="/project/avtostar-ecu/">
-            <div><p class="project-meta">AVTOSTAR · STM32 · ENGINE MANAGEMENT</p><h3>AVTOSTAR ECU</h3><p>Концепция модульного семейства ECU-4/6/8 на общей архитектуре STM32 с планируемой интеграцией rusEFI. Готового испытанного контроллера пока нет.</p><div class="tags"><span>STM32F407</span><span>rusEFI</span><span>Automotive</span></div><span class="text-link">Концепция и ограничения →</span></div><div class="detail-note">Концепция · проектирование</div>
-          </a>
           <a class="detail-card" href="/project/flyback-transformer-designer/">
             <div><p class="project-meta">POWER ELECTRONICS · MAGNETICS · PYTHON</p><h3>Flyback Transformer Designer</h3><p>Ранний прототип инструмента для предварительного расчёта многобмоточных flyback-трансформаторов в режиме DCM. Расчёты ещё не подтверждены безопасными аппаратными испытаниями.</p><div class="tags"><span>Flyback</span><span>DCM</span><span>Transformer</span></div><span class="text-link">Описание прототипа →</span></div><div class="detail-note">Ранний прототип · расчёты предварительные</div>
           </a>
@@ -65,16 +87,14 @@
             <div class="detail-note">Концепция · в проработке</div>
           </article>
 
-          <a class="detail-card" href="/project/avtostar-road/">
-            <div><p class="project-meta">AVTOSTAR · GPS · IMU · DATA</p><h3>AVTOSTAR Road</h3><p>Исследовательская платформа дорожных измерений: регистратор ESP32, GPS/IMU, Android-шлюз и серверная аналитика. Базовые узлы проверялись отдельно; интеграция продукта продолжается.</p><div class="tags"><span>ESP32</span><span>GPS</span><span>IMU</span><span>Android</span></div><span class="text-link">Архитектура и текущая стадия →</span></div><div class="detail-note">Опытный образец · интеграция продолжается</div>
-          </a>
+          
         </div>
       </div>
     </section>
 
     <section class="section alt">
       <div class="container">
-        <p class="section-label">02 / AUTOMOTIVE & TRAVEL</p>
+        <p class="section-label">03 / AUTOMOTIVE & TRAVEL</p>
         <h2 class="section-title">Машины как инженерный конструктор</h2>
         <div class="project-cards">
           <a class="detail-card image-detail" href="/project/paz-3206/">
@@ -100,7 +120,7 @@
 
     <section class="section alt">
       <div class="container">
-        <p class="section-label">02 / ИЗ АРХИВА РЕМОНТОВ</p>
+        <p class="section-label">04 / ИЗ АРХИВА РЕМОНТОВ</p>
         <h2 class="section-title">Документированные этапы старых проектов</h2>
         <p>Отдельные статьи о выполненных работах — с техническими подробностями, фотографиями и результатами.</p>
         <div class="project-cards">
@@ -113,7 +133,7 @@
     </section>
     <section class="section">
       <div class="container">
-        <p class="section-label">03 / SOFTWARE & AUTOMATION</p>
+        <p class="section-label">05 / SOFTWARE & AUTOMATION</p>
         <h2 class="section-title">Когда проще написать своё</h2>
         <div class="project-cards">
           <article class="detail-card"><div><p class="project-meta">PYTHON · UBUNTU · DATABASE</p><h3>Автоматизация технической поддержки</h3><p>Самодельная система для команды поддержки: сервер из старого ПК, Ubuntu без GUI, Python-сервис проверки общей почты, БД обращений и клиентская часть в локальной сети. Статусы исключили дублирование работы и дали статистику.</p></div><div class="detail-note">История · использовался в работе</div></article>
@@ -126,7 +146,7 @@
     </section>
     <section class="section alt" id="lab-automation">
       <div class="container">
-        <div class="section-head"><div><p class="section-label">04 / LAB AUTOMATION</p><h2 class="section-title">Автоматизация лаборатории</h2></div><a class="text-link" href="/project/lab-automation/">Подробнее →</a></div>
+        <div class="section-head"><div><p class="section-label">06 / LAB AUTOMATION</p><h2 class="section-title">Автоматизация лаборатории</h2></div><a class="text-link" href="/project/lab-automation/">Подробнее →</a></div>
         <p class="lead">Пять открытых утилит для повторяющихся инженерных задач: подготовка спецификаций и печатных плат, сверловка CNC, прошивка STM32 и архивирование измерений.</p>
         <div class="project-cards">
           <!-- LAB_TOOLS_GENERATED_START -->
@@ -142,7 +162,7 @@
 
     <section class="section alt" id="early-projects">
       <div class="container">
-        <p class="section-label">05 / EARLY PROJECTS · ARCHIVE</p>
+        <p class="section-label">07 / EARLY PROJECTS · ARCHIVE</p>
         <h2 class="section-title">С чего начиналась автоматизация</h2>
         <p class="lead">Эти разработки сохранены как история обучения и экспериментов с Python и API социальных сетей. Проекты давно не поддерживаются и не предназначены для современных рабочих установок.</p>
         <div class="project-cards">

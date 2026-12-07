@@ -133,7 +133,7 @@ class DocumentationContractsTests(unittest.TestCase):
 
     def test_avtostar_project_pages_are_in_sitemap_and_statused_carefully(self):
         sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
-        routes = ("avtostar-road", "avtostar-home", "avtostar-ecu",
+        routes = ("avtostar", "avtostar-road", "avtostar-home", "avtostar-ecu",
                   "flyback-transformer-designer", "kicad-component-library")
         for slug in routes:
             with self.subTest(slug=slug):
