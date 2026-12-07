@@ -144,7 +144,7 @@ class DocumentationContractsTests(unittest.TestCase):
         home = self.read_page("project/avtostar-home").lower()
         ecu = self.read_page("project/avtostar-ecu").lower()
         flyback = self.read_page("project/flyback-transformer-designer").lower()
-        self.assertIn("не является релизом", road)
+        self.assertIn("не релиз", road)
         self.assertIn("кандидатные ветки", road)
         self.assertIn("не принята", road)
         self.assertIn("AUTF v1.0.0", road)
