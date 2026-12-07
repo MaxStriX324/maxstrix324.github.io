@@ -15,6 +15,7 @@ PREVIEWS = {
     "project/lab-automation": "lab-tools",
     "project/kicad-bom-chipdip": "kicad-bom",
     "project/stm32-stlink-flasher": "stm32-flasher",
+    "project/avtostar": "projects",
     "project/avtostar-road": "projects",
     "project/avtostar-home": "projects",
     "project/avtostar-ecu": "projects",
@@ -36,8 +37,8 @@ class PortfolioPresentationTests(unittest.TestCase):
             '\n        </div>\n      </div>\n    </section>', 1
         )[0]
         self.assertLess(showcase.index("LAB_TOOLS_GENERATED_START"),
-                        showcase.index('href="/project/avtostar-road/"'))
-        self.assertLess(showcase.index('href="/project/avtostar-road/"'),
+                        showcase.index('href="/project/avtostar/"'))
+        self.assertLess(showcase.index('href="/project/avtostar/"'),
                         showcase.index('href="/project/900-pyk/"'))
         self.assertLess(showcase.index('href="/project/900-pyk/"'),
                         showcase.index('href="/project/workbalance/"'))
@@ -72,6 +73,22 @@ class PortfolioPresentationTests(unittest.TestCase):
                 self.assertIn('property="og:image:width" content="1200"', html)
                 self.assertIn('property="og:image:height" content="630"', html)
                 self.assertIn('name="twitter:card" content="summary_large_image"', html)
+
+
+    def test_avtostar_brand_hub_and_family_navigation(self):
+        hub = page("project/avtostar")
+        catalog = page("project")
+        homepage = page(".")
+        self.assertIn('rel="canonical" href="https://maxstrix324.github.io/project/avtostar/"', hub)
+        self.assertIn('class="avtostar-page"', hub)
+        self.assertIn("автомобильной электроники", hub)
+        self.assertIn("фамилии Стародуб", hub)
+        for slug in ("avtostar-road", "avtostar-home", "avtostar-ecu"):
+            with self.subTest(slug=slug):
+                self.assertIn(f'href="/project/{slug}/"', hub)
+                self.assertIn(f'href="/project/{slug}/"', catalog)
+        self.assertIn('href="/project/avtostar/"', homepage)
+        self.assertIn("AVTOSTAR", catalog)
 
     def test_about_uses_real_portrait_for_preview(self):
         html = page("about")
