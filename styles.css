@@ -125,3 +125,6 @@
 .avtostar-home-card:hover{border-color:#f47a24}
 @media(max-width:900px){.avtostar-track-grid{grid-template-columns:1fr}.avtostar-principles{grid-template-columns:1fr}.avtostar-intro-grid{grid-template-columns:1fr}}
 @media(max-width:650px){.avtostar-overview-card{padding:24px 22px}.avtostar-foundation-grid{grid-template-columns:1fr}.avtostar-track-card{min-height:auto}}
+
+.hero .actions .button[href="/project/avtostar/"]{border-color:#704323;color:#ffad75}
+.hero .actions .button[href="/project/avtostar/"]:hover{background:#21170f;border-color:#f47a24}

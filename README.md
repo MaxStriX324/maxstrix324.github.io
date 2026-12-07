@@ -9,7 +9,7 @@
 - **Главная** — краткое знакомство, направления работы, избранные проекты, путешествия и публичные ресурсы;
 - **About** — подробная биография: от первых программ и автомобильных проектов до профессиональной схемотехники и электропривода;
 - **Privacy** — информация о статистике и настройках согласия;
-- **Проекты** — каталог `/project/`, обзорная страница семейства [AVTOSTAR](/project/avtostar/) и страницы Road, Home и ECU, Flyback Transformer Designer, KiCad Component Library, автомобильных и программных разработок;
+- **Проекты** — каталог `/project/`, обзорная страница семейства [AVTOSTAR](https://maxstrix324.github.io/project/avtostar/) и страницы Road, Home и ECU, Flyback Transformer Designer, KiCad Component Library, автомобильных и программных разработок;
 - **Автоматизация лаборатории** — пять утилит: KiCad BOM → ChipDip, SVG → LaserGRBL, DRL → CNC3018, STM32 ST-Link Flasher и архив измерений Rigol;
 - **Библиотека KiCad** — отдельный публичный репозиторий символов, посадочных мест и предварительных 3D-моделей: [kicad-component-library](https://github.com/MaxStriX324/kicad-component-library);
 
