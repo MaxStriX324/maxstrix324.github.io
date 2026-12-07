@@ -84,9 +84,9 @@
       "repository": "https://github.com/MaxStriX324/rigol-oscilloscope-sorter",
       "page": "",
       "meta": "RIGOL · SMB · AUTOMATION",
-      "description": "Сортировка файлов Rigol DHO814/DHO924S после 60 секунд без изменений; экспорт поддерживаемых измерений в Excel. Подтверждены 4 аналоговых и 16 цифровых каналов DHO924S + PLA2216.",
+      "description": "Сортировка файлов Rigol DHO814/DHO924S после 60 секунд без изменений; подтверждён Excel-экспорт 20 каналов (CH1–CH4 и D0–D15) на DHO924S + PLA2216.",
       "profile_task": "Архивирование измерений",
-      "profile_result": "Архив с задержкой 60 с; Excel: 4 аналоговых + 16 цифровых",
+      "profile_result": "Архив после 60 с; Excel: 20 каналов (4 аналоговых CH1–CH4 + 16 цифровых D0–D15)",
       "input": "PNG, CSV/BIN, STP",
       "output": "архив и XLSX поддерживаемых сигналов",
       "tags": [

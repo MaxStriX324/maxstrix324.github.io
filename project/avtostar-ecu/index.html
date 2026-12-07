@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg"><meta name="theme-color" content="#07111f">
+  <title>AVTOSTAR ECU — модульная STM32 система управления двигателем | MaxStriX324</title>
+  <meta name="description" content="AVTOSTAR ECU — концепция модульной STM32 платформы управления двигателем ECU-4/6/8 с планируемой интеграцией rusEFI. Готового испытанного ECU пока нет.">
+  <meta name="robots" content="index,follow"><link rel="canonical" href="https://maxstrix324.github.io/project/avtostar-ecu/">
+  <meta property="og:type" content="article"><meta property="og:title" content="AVTOSTAR ECU — modular STM32 engine management">
+  <meta property="og:description" content="Проектирование семейства ECU-4/6/8 на общей архитектуре. Стадия концепции и планирования интеграции.">
+  <meta property="og:url" content="https://maxstrix324.github.io/project/avtostar-ecu/">
+  <meta property="og:image" content="https://maxstrix324.github.io/assets/social/projects.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Инженерные проекты MaxStriX324"><meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <nav class="nav"><div class="container nav-inner"><a class="brand" href="/">MaxStriX324</a><div class="nav-links"><a href="/">Главная</a><a href="/about/">Обо мне</a><a href="/project/">Проекты</a><a href="https://github.com/MaxStriX324">GitHub</a></div></div></nav>
+  <header class="subhero case-hero"><div class="container narrow">
+    <p class="eyebrow">AVTOSTAR · AUTOMOTIVE ELECTRONICS · STM32</p><h1>AVTOSTAR ECU</h1>
+    <p class="lead">Концепция семейства модульных блоков управления двигателем на общей аппаратной и программной архитектуре. Первый целевой вариант — ECU-8 на STM32F407VG с планируемой интеграцией экосистемы rusEFI.</p>
+    <div class="case-summary-tags"><span>Концепция</span><span>STM32F407VG</span><span>Интеграция не завершена</span></div>
+    <div class="actions"><a class="button primary" href="https://github.com/MaxStriX324/AVTOSTAR-ECU">Репозиторий проекта ↗</a><a class="button" href="/project/">Все проекты</a></div>
+  </div></header>
+  <main>
+    <section class="section case-intro"><div class="container article-layout">
+      <aside class="article-aside"><p class="section-label">ПРОЕКТ / КРАТКО</p><div class="fact-list"><p><span>Платформа</span><strong>STM32F407VG · планируется</strong></p>
+        <p><span>Семейство</span><strong>ECU-4 · ECU-6 · ECU-8</strong></p>
+        <p><span>ПО</span><strong>rusEFI · интеграция планируется</strong></p>
+        <p><span>Первый двигатель</span><strong>ЗМЗ-5234 V8 · целевой стенд</strong></p>
+        <p><span>Стадия</span><strong>Концепция · планирование аппаратуры и ПО</strong></p></div></aside>
+      <article class="article prose-long"><h2>Идея платформы</h2>
+        <p>AVTOSTAR ECU задуман как семейство контроллеров для двигателей с разным количеством цилиндров. Общая архитектура должна позволить развивать ECU-4, ECU-6 и ECU-8 на повторно используемых узлах питания, ядре STM32, входных цепях, выходных драйверах, CAN и диагностических интерфейсах.</p>
+        <h2>План разработки</h2>
+        <p>Первым этапом планируется спроектировать и электрически проверить базовую версию ECU-8, а затем использовать её как основу для младших вариантов. Для интеграции прошивки рассматривается отдельная конфигурация платы в экосистеме rusEFI; готовый upstream-образ не считается автоматически совместимым с новой платой.</p>
+        <p>Первый целевой двигатель для стендовой интеграции — ЗМЗ-5234 V8. Это план испытаний, а не заявление о готовой установке.</p></article>
+    </div></section>
+    <section class="section alt"><div class="container narrow"><p class="section-label">ЗРЕЛОСТЬ И БЕЗОПАСНОСТЬ</p><h2 class="section-title">Пока не готовый блок управления</h2><div class="prose">
+        <p>Репозиторий не содержит готовый испытанный ECU, прошивку, готовую к записи в автомобильный контроллер, или выпущенные производственные файлы KiCad. Архитектура, требования и распределение сигналов относятся к стадии проектирования.</p>
+        <p>Контроллер управляет работающим двигателем. До завершения электрической защиты, обработки отказов, интеграции прошивки, стендовых и моторных испытаний и оценки электромагнитной совместимости проект нельзя устанавливать на дорожный автомобиль или представлять как готовое изделие.</p>
+      </div></div></section>
+  </main>
+  <footer><div class="container footer-inner"><div><strong>Максим Стародуб · MaxStriX324</strong><p>AVTOSTAR · автомобильная электроника.</p></div><div class="footer-links"><a href="/privacy/">Конфиденциальность</a><a href="/">Главная</a><a href="/project/">Проекты</a><a href="https://github.com/MaxStriX324">GitHub</a></div></div></footer>
+  <script defer src="/assets/analytics.js"></script>
+</body>
+</html>

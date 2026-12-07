@@ -9,13 +9,13 @@
 - **Главная** — краткое знакомство, направления работы, избранные проекты, путешествия и публичные ресурсы;
 - **About** — подробная биография: от первых программ и автомобильных проектов до профессиональной схемотехники и электропривода;
 - **Privacy** — информация о статистике и настройках согласия;
-- **Проекты** — каталог `/project/` и отдельные страницы автомобильных, программных и инженерных разработок;
+- **Проекты** — каталог `/project/` и отдельные страницы AVTOSTAR Road, Home и ECU, Flyback Transformer Designer, KiCad Component Library, автомобильных и программных разработок;
 - **Автоматизация лаборатории** — пять утилит: KiCad BOM → ChipDip, SVG → LaserGRBL, DRL → CNC3018, STM32 ST-Link Flasher и архив измерений Rigol;
 - **Библиотека KiCad** — отдельный публичный репозиторий символов, посадочных мест и предварительных 3D-моделей: [kicad-component-library](https://github.com/MaxStriX324/kicad-component-library);
 
 ## Темы
 
-`STM32` · `C` · `Python` · `Kotlin` · `CAN` · `RS-485` · `KiCad` · `Power Electronics` · `Electric Drives` · `EV` · `Automotive` · `Automation` · `Reverse Engineering`
+`C/C++` · `STM32` · `ESP32` · `ESP8266` · `Python` · `Kotlin` · `CAN/CANopen` · `Modbus` · `RS-485` · `KiCad` · `Power Electronics` · `Electric Drives` · `EV` · `Automotive` · `Automation`
 
 ## Отдельный веб-проект
 
@@ -57,7 +57,7 @@
 
 ## GitHub About и темы репозиториев
 
-Единый список рекомендуемых `description`, `homepage` и `topics` для восьми актуальных репозиториев: [`data/github-about.json`](data/github-about.json). Инструкция: [`docs/GITHUB_ABOUT.md`](docs/GITHUB_ABOUT.md).
+Единый список рекомендуемых `description`, `homepage` и `topics` для 11 публичных репозиториев: [`data/github-about.json`](data/github-about.json). Инструкция: [`docs/GITHUB_ABOUT.md`](docs/GITHUB_ABOUT.md).
 
 ```bash
 python scripts/sync_github_about.py --show
@@ -100,7 +100,7 @@ GitHub Actions проверяет соответствие **карточек с
 
 ## Актуальность проектов
 
-По состоянию на 12 ноября 2026 года страницы ПАЗ-3206 и Nissan Leaf дополнены сведениями из опубликованных материалов DRIVE2. Для ПАЗ-3206 отражены перенос аварийной двери на место пневматической «гармошки» и замена водительской двери; оставшиеся кузовные работы не обозначаются завершёнными. Для Nissan Leaf указаны приобретённые компоненты, текущий исследовательский статус и ссылки на технические статьи. На главной и в каталоге отмечена отдельная публичная библиотека компонентов KiCad. Эти сведения обновлены вручную; приватный архив публикаций не подключён к публичному сайту.
+По состоянию на 8 декабря 2026 года портфолио дополнено страницами AVTOSTAR Road, AVTOSTAR Home, AVTOSTAR ECU, Flyback Transformer Designer и KiCad Component Library. Для AVTOSTAR Road явно указана стадия прототипа и незавершённой интеграции; для Home — незавершённые аппаратные испытания; ECU обозначен как концепция, а Flyback Designer — как ранний прототип. Для ПАЗ-3206 и Nissan Leaf сохранены сведения из опубликованных материалов DRIVE2. Эти сведения обновляются вручную; приватный архив публикаций не подключён к публичному сайту.
 
 ## Фотографии проектов
 

@@ -29,7 +29,7 @@
     {
       "repo": "MaxStriX324/kicad-component-library",
       "description": "Open KiCad symbols, footprints and 3D models with one-click Windows installation and updates.",
-      "homepage": "https://github.com/MaxStriX324/kicad-component-library",
+      "homepage": "https://maxstrix324.github.io/project/kicad-component-library/",
       "topics": [
         "kicad",
         "pcb",
@@ -102,6 +102,49 @@
         "python",
         "xlsx",
         "electronics"
+      ]
+    },
+    {
+      "repo": "MaxStriX324/avtostar-smart-home",
+      "description": "Modular local home and camper automation with ESP-NOW, RS-485 and ESP8266 devices.",
+      "homepage": "https://maxstrix324.github.io/project/avtostar-home/",
+      "topics": [
+        "avtostar",
+        "smart-home",
+        "home-automation",
+        "esp8266",
+        "esp-now",
+        "rs485",
+        "embedded",
+        "hardware"
+      ]
+    },
+    {
+      "repo": "MaxStriX324/AVTOSTAR-ECU",
+      "description": "Modular STM32 engine-control platform: ECU-4/6/8 architecture and rusEFI integration planning.",
+      "homepage": "https://maxstrix324.github.io/project/avtostar-ecu/",
+      "topics": [
+        "avtostar",
+        "stm32",
+        "ecu",
+        "rusefi",
+        "automotive",
+        "embedded",
+        "engine-management",
+        "hardware"
+      ]
+    },
+    {
+      "repo": "MaxStriX324/flyback-transformer-designer",
+      "description": "Early-stage tool for preliminary multi-winding flyback transformer design and optimization.",
+      "homepage": "https://maxstrix324.github.io/project/flyback-transformer-designer/",
+      "topics": [
+        "flyback",
+        "transformer-design",
+        "power-electronics",
+        "python",
+        "engineering",
+        "prototype"
       ]
     }
   ]

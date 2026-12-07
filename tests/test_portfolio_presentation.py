@@ -15,6 +15,11 @@ PREVIEWS = {
     "project/lab-automation": "lab-tools",
     "project/kicad-bom-chipdip": "kicad-bom",
     "project/stm32-stlink-flasher": "stm32-flasher",
+    "project/avtostar-road": "projects",
+    "project/avtostar-home": "projects",
+    "project/avtostar-ecu": "projects",
+    "project/flyback-transformer-designer": "projects",
+    "project/kicad-component-library": "projects",
 }
 
 
@@ -25,12 +30,14 @@ def page(route):
 class PortfolioPresentationTests(unittest.TestCase):
     def test_homepage_leads_with_engineering(self):
         homepage = page(".")
-        self.assertIn("Инженер-схемотехник. Разрабатываю электронные устройства", homepage)
+        self.assertIn("Инженер-разработчик. Создаю электронные устройства", homepage)
         self.assertIn('<a class="button primary" href="/project/">Инженерные проекты</a>', homepage)
         showcase = homepage.split('<div class="showcase-grid">', 1)[1].split(
             '\n        </div>\n      </div>\n    </section>', 1
         )[0]
         self.assertLess(showcase.index("LAB_TOOLS_GENERATED_START"),
+                        showcase.index('href="/project/avtostar-road/"'))
+        self.assertLess(showcase.index('href="/project/avtostar-road/"'),
                         showcase.index('href="/project/900-pyk/"'))
         self.assertLess(showcase.index('href="/project/900-pyk/"'),
                         showcase.index('href="/project/workbalance/"'))
@@ -84,7 +91,7 @@ class PortfolioPresentationTests(unittest.TestCase):
         module = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(module)
         records = module.load_records()
-        self.assertEqual(len(records), 7)
+        self.assertEqual(len(records), 11)
         for record in records:
             with self.subTest(repo=record["repo"]):
                 self.assertTrue(record["homepage"].startswith("https://maxstrix324.github.io/"))
