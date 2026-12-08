@@ -19,7 +19,7 @@
     <p class="eyebrow">AVTOSTAR · AUTOMOTIVE ELECTRONICS · STM32</p><h1>AVTOSTAR ECU</h1>
     <p class="lead">Концепция семейства модульных блоков управления двигателем на общей аппаратной и программной архитектуре. Первый целевой вариант — ECU-8 на STM32F407VG с планируемой интеграцией экосистемы rusEFI.</p>
     <div class="case-summary-tags"><span>Концепция</span><span>STM32F407VG</span><span>Интеграция не завершена</span></div>
-    <div class="actions"><a class="button primary" href="https://github.com/MaxStriX324/AVTOSTAR-ECU">Репозиторий проекта ↗</a><a class="button" href="/project/avtostar/">Семейство AVTOSTAR</a><a class="button" href="/project/">Все проекты</a></div>
+    <div class="actions"><a class="button primary" href="https://github.com/MaxStriX324/AVTOSTAR-ECU">Репозиторий проекта ↗</a><a class="button" href="#system-architecture">Функциональная схема</a><a class="button" href="/project/avtostar/">Семейство AVTOSTAR</a><a class="button" href="/project/">Все проекты</a></div>
   </div></header>
   <main>
     <section class="section case-intro"><div class="container article-layout">
@@ -33,6 +33,15 @@
         <h2>План разработки</h2>
         <p>Первым этапом планируется спроектировать и электрически проверить базовую версию ECU-8, а затем использовать её как основу для младших вариантов. Для интеграции прошивки рассматривается отдельная конфигурация платы в экосистеме rusEFI; готовый upstream-образ не считается автоматически совместимым с новой платой.</p>
         <p>Первый целевой двигатель для стендовой интеграции — ЗМЗ-5234 V8. Это план испытаний, а не заявление о готовой установке.</p></article>
+    </div></section>
+    <section class="section av-architecture" id="system-architecture"><div class="container">
+      <p class="section-label">АРХИТЕКТУРА / ФУНКЦИОНАЛЬНАЯ СХЕМА</p>
+      <h2 class="section-title">Модульная архитектура ECU</h2>
+      <figure class="av-arch-figure">
+        <figcaption>Целевая функциональная схема, все три звена находятся на стадии проектирования.</figcaption>
+        <ol class="av-arch-flow"><li class="av-arch-node av-arch-planned"><span class="av-arch-tech">Датчики · защита</span><strong>Входные цепи</strong><p>Согласование сигналов, измерения и обработка входов.</p><small>Проектирование</small><span class="av-arch-connector" aria-hidden="true">→</span></li><li class="av-arch-node av-arch-planned"><span class="av-arch-tech">STM32F407VG · rusEFI</span><strong>Ядро управления</strong><p>Общая вычислительная платформа, планируемая интеграция ПО, CAN и диагностика.</p><small>Проектирование</small><span class="av-arch-connector" aria-hidden="true">→</span></li><li class="av-arch-node av-arch-planned"><span class="av-arch-tech">Драйверы · защита</span><strong>Выходные цепи</strong><p>Управление исполнительными механизмами по результатам вычислений.</p><small>Проектирование</small></li></ol><div class="av-arch-branch"><strong>Общие узлы семейства ECU-4 / ECU-6 / ECU-8</strong><p>Питание, входные цепи, вычислительное ядро и выходные драйверы проектируются для повторного использования. Первый целевой вариант — ECU-8.</p></div>
+        <p class="av-arch-note">Не электрическая схема и не инструкция по подключению. Готового испытанного блока нет; необходимы электрические, стендовые и моторные испытания.</p>
+      </figure>
     </div></section>
     <section class="section alt"><div class="container narrow"><p class="section-label">ЗРЕЛОСТЬ И БЕЗОПАСНОСТЬ</p><h2 class="section-title">Пока не готовый блок управления</h2><div class="prose">
         <p>Репозиторий не содержит готовый испытанный ECU, прошивку, готовую к записи в автомобильный контроллер, или выпущенные производственные файлы KiCad. Архитектура, требования и распределение сигналов относятся к стадии проектирования.</p>

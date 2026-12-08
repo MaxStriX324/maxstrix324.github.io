@@ -19,7 +19,7 @@
     <p class="eyebrow">AVTOSTAR · ROAD TELEMETRY · R&D</p><h1>AVTOSTAR Road</h1>
     <p class="lead">Исследовательская платформа для сбора и синхронизации дорожных измерений — от автономного регистратора до Android-шлюза и серверной аналитики.</p>
     <div class="case-summary-tags"><span>Физический прототип</span><span>Активная интеграция</span><span>Не релиз</span></div>
-    <div class="actions"><a class="button primary" href="#stage">Стадия разработки</a><a class="button" href="/project/avtostar/">Семейство AVTOSTAR</a><a class="button" href="/project/">Все проекты</a></div>
+    <div class="actions"><a class="button primary" href="#stage">Стадия разработки</a><a class="button" href="#system-architecture">Функциональная схема</a><a class="button" href="/project/avtostar/">Семейство AVTOSTAR</a><a class="button" href="/project/">Все проекты</a></div>
   </div></header>
   <main>
     <section class="section case-intro"><div class="container article-layout">
@@ -33,6 +33,15 @@
         <h2 id="architecture">Архитектура</h2>
         <p>Автономный регистратор на ESP32 записывает инерциальные измерения и GPS на карту памяти. Android-приложение используется как мобильный участник системы: для связи с устройством, работы с поездкой и синхронизации данных. Серверная часть принимает исходные материалы, хранит их и предоставляет инструменты просмотра и анализа.</p>
         <p>Ключевой принцип — не терять исходные данные и не смешивать результаты разных устройств, поездок и временных шкал. Универсальный формат данных и правила синхронизации развиваются вместе с интеграцией платформы.</p></article>
+    </div></section>
+    <section class="section av-architecture" id="system-architecture"><div class="container">
+      <p class="section-label">АРХИТЕКТУРА / ФУНКЦИОНАЛЬНАЯ СХЕМА</p>
+      <h2 class="section-title">От измерения до анализа</h2>
+      <figure class="av-arch-figure">
+        <figcaption>Целевой поток данных. Стадия каждого звена указана отдельно.</figcaption>
+        <ol class="av-arch-flow"><li class="av-arch-node av-arch-prototype"><span class="av-arch-tech">ESP32 · IMU · GPS · SD</span><strong>Регистратор</strong><p>Сбор исходных измерений, локальная запись и привязка к времени.</p><small>Физический прототип</small><span class="av-arch-connector" aria-hidden="true">→</span></li><li class="av-arch-node av-arch-development"><span class="av-arch-tech">AUTF · Android</span><strong>Обмен и синхронизация</strong><p>Передача записей, согласование времени и добавление измерений телефона.</p><small>Интеграция</small><span class="av-arch-connector" aria-hidden="true">→</span></li><li class="av-arch-node av-arch-development"><span class="av-arch-tech">Хранилище · анализ · веб</span><strong>Серверная обработка</strong><p>Приём оригиналов, обработка измерений, просмотр результатов и исследование покрытия.</p><small>Разработка и интеграция</small></li></ol><div class="av-arch-branch"><strong>Дополнительные источники</strong><p>Сотовые измерения, OBD и отдельные датчики расширяют состав телеметрии по мере проверки драйверов и синхронизации. Android может выступать самостоятельным источником измерений.</p></div>
+        <p class="av-arch-note">Схема показывает целевую архитектуру, а не подтверждённую сквозную передачу или готовый детектор дефектов дороги. Исходные данные сохраняются для последующей обработки.</p>
+      </figure>
     </div></section>
     <section class="section alt" id="stage"><div class="container narrow"><p class="section-label">СТАДИЯ РАЗРАБОТКИ</p><h2 class="section-title">Прототип и интеграция</h2><div class="prose">
         <p>Базовый регистратор собран; отдельные узлы проходили стендовые проверки, а сбор данных проводился в полевых поездках. Параллельно развиваются Android-приложение, серверный приём данных и общий контракт обмена.</p>

@@ -91,6 +91,26 @@ class PortfolioPresentationTests(unittest.TestCase):
         self.assertIn('href="/project/avtostar/"', homepage)
         self.assertIn("AVTOSTAR", catalog)
 
+    def test_avtostar_functional_architecture(self):
+        hub = page("project/avtostar")
+        self.assertIn('id="architecture"', hub)
+        for slug, expected in {
+            "road": ("Физический прототип", "Интеграция"),
+            "home": ("Прямой обмен: ESP-NOW", "Проектирование"),
+            "ecu": ("STM32F407VG", "Проектирование"),
+        }.items():
+            with self.subTest(slug=slug):
+                route = f"project/avtostar-{slug}"
+                html = page(route)
+                self.assertIn(f'href="/{route}/#system-architecture"', hub)
+                self.assertIn('id="system-architecture"', html)
+                self.assertIn('class="av-arch-flow"', html)
+                self.assertIn('href="#system-architecture"', html)
+                for marker in expected:
+                    self.assertIn(marker, html)
+        self.assertNotIn("github.com/maxstrix324/avtostar-road",
+                         page("project/avtostar-road").lower())
+
     def test_about_uses_real_portrait_for_preview(self):
         html = page("about")
         self.assertIn('property="og:image" content="https://maxstrix324.github.io/assets/portrait.jpg"', html)

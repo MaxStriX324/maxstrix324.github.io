@@ -19,7 +19,7 @@
     <p class="eyebrow">AVTOSTAR · SMART HOME · EMBEDDED</p><h1>AVTOSTAR Home</h1>
     <p class="lead">Модульная система локальной автоматизации для дома и автодома. Устройства взаимодействуют напрямую по ESP-NOW или через проводную шину RS-485, а центральный контроллер предоставляет локальный интерфейс управления.</p>
     <div class="case-summary-tags"><span>Local-first</span><span>ESP8266</span><span>ESP-NOW · RS-485</span></div>
-    <div class="actions"><a class="button primary" href="https://github.com/MaxStriX324/avtostar-smart-home">Репозиторий проекта ↗</a><a class="button" href="/project/avtostar/">Семейство AVTOSTAR</a><a class="button" href="/project/">Все проекты</a></div>
+    <div class="actions"><a class="button primary" href="https://github.com/MaxStriX324/avtostar-smart-home">Репозиторий проекта ↗</a><a class="button" href="#system-architecture">Функциональная схема</a><a class="button" href="/project/avtostar/">Семейство AVTOSTAR</a><a class="button" href="/project/">Все проекты</a></div>
   </div></header>
   <main>
     <section class="section case-intro"><div class="container article-layout">
@@ -35,6 +35,15 @@
         <ul><li><strong>ESP-12F Debug Module v1.0</strong> — универсальная отладочная плата для разработки и проверки аппаратуры и прошивок.</li>
         <li><strong>Switch 2</strong> — двухклавишный сенсорный выключатель.</li><li><strong>Relay 2</strong> — двухканальный модуль управления нагрузками.</li>
         <li><strong>Control</strong> — центральный контроллер с локальным интерфейсом, сценариями и диагностикой.</li></ul></article>
+    </div></section>
+    <section class="section av-architecture" id="system-architecture"><div class="container">
+      <p class="section-label">АРХИТЕКТУРА / ФУНКЦИОНАЛЬНАЯ СХЕМА</p>
+      <h2 class="section-title">Локальная сеть устройств</h2>
+      <figure class="av-arch-figure">
+        <figcaption>Целевая топология: прямое управление не требует обязательного центрального контроллера.</figcaption>
+        <ol class="av-arch-flow"><li class="av-arch-node av-arch-planned"><span class="av-arch-tech">ESP8266 · входы</span><strong>Switch 2</strong><p>Сенсорные клавиши и локальная команда.</p><small>Проектирование</small><span class="av-arch-connector" aria-hidden="true">↔</span></li><li class="av-arch-node av-arch-planned"><span class="av-arch-tech">ESP8266 · выходы</span><strong>Relay 2</strong><p>Управление нагрузками и локальное состояние выходов.</p><small>Проектирование</small></li></ol><div class="av-arch-branch"><strong>Прямой обмен: ESP-NOW</strong><p>Вариант WR предусматривает также RS-485. Control — отдельный узел для локального веб-интерфейса, сценариев и диагностики, а не обязательный посредник каждой команды.</p></div><div class="av-arch-branch"><strong>Аппаратная основа: ESP-12F Debug Module v1.0</strong><p>Опубликованы схема, PCB, BOM и производственные файлы. Статический аудит выполнен; физические испытания впереди.</p></div>
+        <p class="av-arch-note">Switch 2, Relay 2 и Control показаны как планируемые устройства; схема не подтверждает работоспособность сети или безопасность подключения нагрузки.</p>
+      </figure>
     </div></section>
     <section class="section alt"><div class="container narrow"><p class="section-label">СОСТОЯНИЕ РАЗРАБОТКИ</p><h2 class="section-title">Конструкция публикуется по мере проверки</h2><div class="prose">
         <p>Для ESP-12F Debug Module v1.0 опубликованы исходники KiCad, BOM и производственный комплект. Статический аудит конструкции и сверка Gerber с Excellon выполнены; изготовление платы и испытания физического образца ещё не завершены.</p>
