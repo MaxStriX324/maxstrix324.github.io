@@ -82,7 +82,8 @@ class PortfolioPresentationTests(unittest.TestCase):
         self.assertIn('rel="canonical" href="https://maxstrix324.github.io/project/avtostar/"', hub)
         self.assertIn('class="avtostar-page"', hub)
         self.assertIn("автомобильной электроники", hub)
-        self.assertIn("фамилии Стародуб", hub)
+        self.assertNotIn("отсылка к фамилии", hub)
+        self.assertIn("Автомобильная техника, автоматика и автоматизация", hub)
         for slug in ("avtostar-road", "avtostar-home", "avtostar-ecu"):
             with self.subTest(slug=slug):
                 self.assertIn(f'href="/project/{slug}/"', hub)
