@@ -111,6 +111,26 @@ class PortfolioPresentationTests(unittest.TestCase):
         self.assertNotIn("github.com/maxstrix324/avtostar-road",
                          page("project/avtostar-road").lower())
 
+    def test_dated_portfolio_milestones(self):
+        catalog = page("project")
+        hub = page("project/avtostar")
+        home = page("project/avtostar-home")
+        self.assertIn('id="milestones"', catalog)
+        self.assertIn('href="/project/#milestones"', page("."))
+        self.assertIn('href="/project/#milestones"', hub)
+        for date in ("2026-12-08", "2026-11", "2026-11-25",
+                     "2026-11-06", "2026-11-03", "2026-09-14"):
+            self.assertIn(f'datetime="{date}"', catalog)
+        for asset in ("900-ruk/desktop-afisha.webp",
+                      "paz-3206/paz-driver-door-final-2026.webp",
+                      "workbalance/today-en.webp"):
+            self.assertIn("/assets/projects/" + asset, catalog)
+            self.assertTrue((ROOT / "assets/projects" / asset).is_file())
+        self.assertIn('id="engineering-evidence"', home)
+        self.assertIn("31 компонент", home)
+        self.assertIn("не результаты измерений", home)
+        self.assertIn("изготовление и испытания не подтверждены", catalog)
+
     def test_about_uses_real_portrait_for_preview(self):
         html = page("about")
         self.assertIn('property="og:image" content="https://maxstrix324.github.io/assets/portrait.jpg"', html)
