@@ -34,7 +34,7 @@
       <h1 class="avtostar-wordmark">AVTO<span>STAR</span></h1>
       <p class="lead">Инженерное семейство проектов на стыке автомобильной электроники, embedded-систем и локальной автоматизации. От аппаратных узлов и firmware до мобильного ПО и серверных инструментов.</p>
       <div class="case-summary-tags"><span>Automotive</span><span>Embedded</span><span>Automation</span><span>Powered by MaxStriX324</span></div>
-      <div class="actions"><a class="button primary" href="#directions">Направления разработки</a><a class="button" href="https://github.com/MaxStriX324">GitHub ↗</a></div>
+      <div class="actions"><a class="button primary" href="#directions">Направления разработки</a><a class="button" href="#architecture">Архитектура</a><a class="button" href="https://github.com/MaxStriX324">GitHub ↗</a></div>
     </div>
   </header>
   <main>
@@ -69,9 +69,21 @@
         </div>
       </div>
     </section>
-    <section class="section">
+    <section class="section" id="architecture">
       <div class="container">
-        <p class="section-label">03 / ИНЖЕНЕРНАЯ БАЗА</p>
+        <p class="section-label">03 / АРХИТЕКТУРА</p>
+        <h2 class="section-title">Три независимые системы</h2>
+        <p class="lead">Аппаратные узлы, встроенное ПО и прикладные инструменты решают разные задачи в каждом проекте. Общие инженерные принципы не означают единую шину, протокол или готовую платформу.</p>
+        <div class="av-arch-overview">
+          <a href="/project/avtostar-road/#system-architecture"><strong>Road</strong><span>Измерения → запись → обмен → анализ</span><small>Физический прототип · интеграция</small></a>
+          <a href="/project/avtostar-home/#system-architecture"><strong>Home</strong><span>Команды ↔ устройства · локальное управление</span><small>Аппаратная разработка</small></a>
+          <a href="/project/avtostar-ecu/#system-architecture"><strong>ECU</strong><span>Входные цепи → STM32 → выходные драйверы</span><small>Концепция · проектирование</small></a>
+        </div>
+      </div>
+    </section>
+    <section class="section alt">
+      <div class="container">
+        <p class="section-label">04 / ИНЖЕНЕРНАЯ БАЗА</p>
         <h2 class="section-title">Инструменты и повторно используемые компоненты</h2>
         <p class="lead">Отдельные проекты обеспечивают разработку, проверку и изготовление аппаратуры. Они не являются самостоятельными продуктами AVTOSTAR, но могут использоваться в нескольких инженерных направлениях.</p>
         <div class="avtostar-foundation-grid">
@@ -82,7 +94,7 @@
     </section>
     <section class="section alt">
       <div class="container">
-        <p class="section-label">04 / ПОДХОД</p>
+        <p class="section-label">05 / ПОДХОД</p>
         <h2 class="section-title">Сначала измерить — затем заявлять</h2>
         <div class="avtostar-principles">
           <article class="avtostar-principle"><span>01</span><h3>Модульность</h3><p>Разделять задачи и аппаратные узлы, чтобы развивать каждое направление независимо.</p></article>
